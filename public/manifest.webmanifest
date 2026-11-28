@@ -1,0 +1,68 @@
+{
+  "name": "Markaz — Online Shopping in Pakistan",
+  "short_name": "Markaz",
+  "description": "Shop fashion, beauty, mobile accessories, home & more on Pakistan's online marketplace. Cash on delivery, fast shipping, easy 7-day returns.",
+  "start_url": "/shop",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#070A56",
+  "background_color": "#FAF6F0",
+  "lang": "en-PK",
+  "categories": ["shopping", "lifestyle", "business"],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Shop Pakistan",
+      "short_name": "Shop",
+      "description": "Browse Pakistani products",
+      "url": "/shop",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Source from China",
+      "short_name": "China",
+      "description": "Browse Chinese suppliers",
+      "url": "/china",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "My Cart",
+      "short_name": "Cart",
+      "description": "View your cart",
+      "url": "/shop/cart",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ],
+  "related_applications": [
+    {
+      "platform": "play",
+      "id": "com.markaz.app",
+      "url": "https://play.google.com/store/apps/details?id=com.markaz.app"
+    },
+    {
+      "platform": "itunes",
+      "id": "6470020517",
+      "url": "https://apps.apple.com/pk/app/id6470020517"
+    }
+  ]
+}

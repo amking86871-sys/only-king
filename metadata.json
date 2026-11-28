@@ -1,0 +1,6 @@
+{
+  "name": "Markaz — Online Shopping in Pakistan",
+  "description": "Shop millions of products at the best prices on Markaz — Pakistani sellers and factory-direct China, cash on delivery and 7-day returns. Resell from home too.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
