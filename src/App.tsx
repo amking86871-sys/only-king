@@ -65,19 +65,26 @@ function AppRouter() {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             entry.target.classList.add('revealed');
+            observer.unobserve(entry.target);
           }
         });
       },
-      { threshold: 0.08, rootMargin: '0px 0px -40px 0px' }
+      { threshold: 0, rootMargin: '120px 0px 120px 0px' }
     );
 
     const timer = setTimeout(() => {
       const elements = document.querySelectorAll('section, article, .reveal-on-scroll');
+      const vh = window.innerHeight || 900;
       elements.forEach((el) => {
         el.classList.add('reveal-on-scroll');
-        observer.observe(el);
+        const rect = el.getBoundingClientRect();
+        if (rect.top < vh + 120) {
+          el.classList.add('revealed');
+        } else {
+          observer.observe(el);
+        }
       });
-    }, 60);
+    }, 30);
 
     return () => {
       clearTimeout(timer);
