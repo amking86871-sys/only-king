@@ -80,6 +80,20 @@ export function ProductDetailPage({ productId }: { productId: string }) {
     product.title.toLowerCase().includes('rgb') ||
     product.category.toLowerCase().includes('electronic');
 
+  const isJewellery =
+    product.title.toLowerCase().includes('necklace') ||
+    product.title.toLowerCase().includes('ring') ||
+    product.title.toLowerCase().includes('earring') ||
+    product.title.toLowerCase().includes('bracelet') ||
+    product.category.toLowerCase().includes('jewellery');
+
+  const isApparel =
+    product.title.toLowerCase().includes('suit') ||
+    product.title.toLowerCase().includes('tracksuit') ||
+    product.title.toLowerCase().includes('kurti') ||
+    product.title.toLowerCase().includes('hoodie') ||
+    product.category.toLowerCase().includes('stitched');
+
   let related: MarkazProduct[] = [];
   if (isWatch) {
     related = COMBINED_PRODUCTS.filter(
@@ -128,6 +142,25 @@ export function ProductDetailPage({ productId }: { productId: string }) {
           p.title.toLowerCase().includes('gaming') ||
           p.title.toLowerCase().includes('rgb') ||
           p.category.toLowerCase().includes('electronic'))
+    );
+  } else if (isJewellery) {
+    related = COMBINED_PRODUCTS.filter(
+      (p) =>
+        p.id !== product.id &&
+        (p.title.toLowerCase().includes('necklace') ||
+          p.title.toLowerCase().includes('ring') ||
+          p.title.toLowerCase().includes('earring') ||
+          p.title.toLowerCase().includes('bracelet') ||
+          p.category.toLowerCase().includes('jewellery'))
+    );
+  } else if (isApparel) {
+    related = COMBINED_PRODUCTS.filter(
+      (p) =>
+        p.id !== product.id &&
+        (p.title.toLowerCase().includes('suit') ||
+          p.title.toLowerCase().includes('tracksuit') ||
+          p.title.toLowerCase().includes('hoodie') ||
+          p.category.toLowerCase().includes('stitched'))
     );
   } else {
     const sameCategory = COMBINED_PRODUCTS.filter(
@@ -426,7 +459,11 @@ export function ProductDetailPage({ productId }: { productId: string }) {
                         ? 'More Cosmetics & Lip Care like this'
                         : isElectronic
                           ? 'More Electronics & Gaming Accessories like this'
-                          : 'More like this'}
+                          : isJewellery
+                            ? 'More Jewellery like this'
+                            : isApparel
+                              ? 'More Clothing & Suits like this'
+                              : 'More like this'}
             </h2>
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-6">
               {relatedSlice.map((item) => (

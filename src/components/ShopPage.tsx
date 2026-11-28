@@ -1316,9 +1316,12 @@ export function ShopPage({
       if (originFilter !== 'all' && p.origin !== originFilter) return false;
       if (selectedCategory !== 'All' && !activeDeck) {
         const catLow = selectedCategory.toLowerCase();
+        const catKeyword = catLow.split("'")[0].trim();
+        const wordRegex = new RegExp(`\\b${catKeyword.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`, 'i');
         const matchesCat =
           p.category.toLowerCase() === catLow ||
-          p.title.toLowerCase().includes(catLow.split("'")[0]);
+          p.category.toLowerCase().startsWith(catLow) ||
+          wordRegex.test(p.title);
         if (!matchesCat && mode !== 'deals') return false;
       }
       if (mode === 'deals' && p.price > 2800) return false;

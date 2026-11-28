@@ -59,17 +59,17 @@ export const ALL_CATEGORIES: CategoryItem[] = [
   },
   {
     "name": "Women's Unstitched",
-    "href": "/shop/home-page/Women&#x27;s%20Unstitched",
+    "href": "/shop/home-page/Women's%20Unstitched",
     "img": "/categoryIcons/1.webp"
   },
   {
     "name": "Women's Stitched",
-    "href": "/shop/home-page/Women&#x27;s%20Stitched",
+    "href": "/shop/home-page/Women's%20Stitched",
     "img": "/categoryIcons/10.webp"
   },
   {
     "name": "Men's Unstitched",
-    "href": "/shop/home-page/Men&#x27;s%20Unstitched",
+    "href": "/shop/home-page/Men's%20Unstitched",
     "img": "/categoryIcons/6.webp"
   },
   {
@@ -79,12 +79,12 @@ export const ALL_CATEGORIES: CategoryItem[] = [
   },
   {
     "name": "Women's Handbags",
-    "href": "/shop/home-page/Women&#x27;s%20Handbags",
+    "href": "/shop/home-page/Women's%20Handbags",
     "img": "/categoryIcons/8.webp"
   },
   {
     "name": "Men's Stitched",
-    "href": "/shop/home-page/Men&#x27;s%20Stitched",
+    "href": "/shop/home-page/Men's%20Stitched",
     "img": "/categoryIcons/11.webp"
   },
   {
@@ -149,7 +149,7 @@ export const ALL_CATEGORIES: CategoryItem[] = [
   },
   {
     "name": "Men's Undergarments",
-    "href": "/shop/home-page/Men&#x27;s%20Undergarments",
+    "href": "/shop/home-page/Men's%20Undergarments",
     "img": "/categoryIcons/28.webp"
   },
   {
@@ -169,12 +169,12 @@ export const ALL_CATEGORIES: CategoryItem[] = [
   },
   {
     "name": "Men's Shawls",
-    "href": "/shop/home-page/Men&#x27;s%20Shawls",
+    "href": "/shop/home-page/Men's%20Shawls",
     "img": "/categoryIcons/14.webp"
   },
   {
     "name": "Women's Shawls",
-    "href": "/shop/home-page/Women&#x27;s%20Shawls",
+    "href": "/shop/home-page/Women's%20Shawls",
     "img": "/categoryIcons/5.webp"
   },
   {
@@ -638,6 +638,50 @@ export const HOME_SECTIONS: HomeSection[] = [
 ];
 
 export const ALL_PRODUCTS: MarkazProduct[] = [
+  {
+    "id": "100000117",
+    "href": "/shop/product/women-casual-sports-suit-yellow-white-ghost-step-dance-set/100000117",
+    "img": "/static-cdn/thumbnails/598917134531_Image.webp",
+    "title": "Women Casual Sports Suit Yellow White Ghost Step Dance Set",
+    "price": 2087,
+    "rating": 5,
+    "sold": 96,
+    "topPick": true,
+    "origin": "china",
+    "category": "Women's Stitched",
+    "brand": "red note finds",
+    "sku": "RN00117",
+    "images": [
+      "/static-cdn/appContentImages/598917134531/MainImageimage_1.webp",
+      "/static-cdn/appContentImages/598917134531/MainImageimage_2.webp",
+      "/static-cdn/appContentImages/598917134531/MainImageimage_3.webp",
+      "/static-cdn/appContentImages/598917134531/MainImageimage_4.webp",
+      "/static-cdn/appContentImages/598917134531/MainImageimage_5.webp"
+    ],
+    "description": "Stylish 2-piece women's casual sports suit in vibrant yellow & white contrast design, ideal for dance, workouts, lounging, and everyday streetwear.\n\n- Soft, breathable fabric for all-day movement and comfort\n- Relaxed trendy fit suitable for sports, dance practice, and casual outings\n- Durable stitching with vibrant colorfast print\n- Cash on delivery across Pakistan with 7-day returns\n\nProduct Code: RN00117"
+  },
+  {
+    "id": "100000070",
+    "href": "/shop/product/gold-plated-heart-clasp-hollow-love-necklace-for-women/100000070",
+    "img": "/static-cdn/thumbnails/891163892637_Image.webp",
+    "title": "Gold Plated Heart Clasp Hollow Love Necklace for Women",
+    "price": 1040,
+    "rating": 5,
+    "sold": 128,
+    "topPick": true,
+    "origin": "china",
+    "category": "Jewellery",
+    "brand": "red note finds",
+    "sku": "RN00070",
+    "images": [
+      "/static-cdn/appContentImages/891163892637/MainImageimage_1.webp",
+      "/static-cdn/appContentImages/891163892637/MainImageimage_2.webp",
+      "/static-cdn/appContentImages/891163892637/MainImageimage_3.webp",
+      "/static-cdn/appContentImages/891163892637/MainImageimage_4.webp",
+      "/static-cdn/appContentImages/891163892637/MainImageimage_5.webp"
+    ],
+    "description": "This elegant gold-plated necklace is perfect for any occasion, from weddings to office events, offering a timeless look that complements both traditional and modern outfits.\n\n- Gold-plated finish for a luxurious look\n- Heart-shaped clasp for a romantic touch\n- Made from durable titanium steel\n- Non-fading and long-lasting design\n- Perfect for weddings, parties, or daily wear\n\nProduct Code: RN00070"
+  },
   {
     "id": "10000002",
     "href": "/shop/product/summer-new-solar-charging-fan-hat-adult-breathable-mesh-hat-sun-protection-outdoor-leisure-baseball-cap/10000002",
